@@ -19,3 +19,4 @@ The only difference is one is 32 bit, the other 16 bit.
 [[/images/32bit/five.png]]
 
 It's likely that the 32bit values have slightly higher SNR recovery (approximately 10%) because they are re-scaled to the full range of the unsigned short (0 - 65535). But this hasn't been tested to confirm.
+For data that has true 32 bit fidelity we would expect a decrease in recovered SNR.
