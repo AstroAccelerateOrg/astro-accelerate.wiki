@@ -9,3 +9,7 @@ The code now reads 32 bit filterbank files. The data in the files are re-scaled 
 
 **Results**
 
+This image shows a comparison of two filterbank files creates using sigproc fake. The only difference is one is 32 bit, the other 16 bit.
+
+[[images/32bit/Screenshot at 2017-06-14 21-39-44.png]]
+ 
