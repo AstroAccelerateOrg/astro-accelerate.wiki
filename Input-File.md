@@ -2,6 +2,10 @@
 
 To run AstroAccelerate you must supply it with an input file that describes what you would like the code to do. This can contain a de-dispersion range, whether or not to mitigate for RFI, to zero-dm, to perform a single pulse search, output peaks in the processed data, perform a periodicity or fourier domain acceleration search.  
 
+To run the code with your input go to the "scripts" direcotry and then type:
+
+_./astroaccelerate.sh ../input_files/<your input file>_
+
 ## **Example**
 
 An example input file might look something like:
