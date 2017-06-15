@@ -1,6 +1,6 @@
 **32 bit Implementation**
 
-The code now reads 32 bit filterbank files. Because a significant r-write of the code would be needed to implement true 32 bit functionality we have produced a routine to scale the data to 16 bits. 
+The code now reads 32 bit filterbank files. Because a significant re-write of the code would be needed to implement true 32 bit functionality we have produced a routine to scale the data to 16 bits. 
 The data in the files are re-scaled to an unsigned short (16 bit value between 0 and 65535). This is achieved by...
 
 1. Finding the maximum and minimum values in the input 32 bit filterbank files.
@@ -19,5 +19,5 @@ The only difference is one is 32 bit, the other 16 bit.
 [[/images/32bit/four.png]]
 [[/images/32bit/five.png]]
 
-It's likely that the 32 bit values have slightly higher SNR recovery (approximately 10%) because they are re-scaled to the full range of the unsigned short (0 - 65535). But this hasn't been tested to confirm.
-For data that has true 32 bit fidelity we would expect a decrease in recovered SNR.
+It's likely that the 32 bit values have slightly higher SNR recovery (approximately 10%) because they are re-scaled to the full range of the unsigned short (0 - 65535) and the 16 bit interbank is not using the full range. But this hasn't been verified.
+For data that has true 32 bit fidelity we would expect a decrease in recovered SNR using this method as opposed to processing the data in its native 32 bits.
