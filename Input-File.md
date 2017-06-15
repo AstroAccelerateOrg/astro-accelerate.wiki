@@ -51,22 +51,40 @@ tells the code to dedisperse from a dm of 500 to a dm of 900 in steps of 0.4 (ma
 
 _sigma_cutoff_ is the SNR cutoff for your single pulse search. 
 
+_max_boxcar_width_in_sec_ tells the single pulse search code what the maximum width (in seconds) of single pulses to search for.  
+
 _analysis_ tells the code to analyse the de-dispersed data outputting data into the output directory, these are binary files and so can be read in gnuplot (for example, you could use python etc) using:
 splot "./57663_22588_B0531+21_000007.fil/global_analysed_frb.dat" binary format="%float%float%float%float" u 1:2:3 palette
 
-_acceleration_ tells the code to perform a Fourier domain acceleration search on the data.
+_acceleration_ tells the code to perform a Fourier domain acceleration search on the data.  
 
-_periodicity_ looks for periodic objects
+_output_ffdot_plan_ tells the code to output the whole f f-dot plane from the FDAS search.  
 
-_output_dmt_ outputs the entire de-dispersed data to a file (in ASCII)
+_output_fdas_list_ tells the code to output just the peaks found in the f f-dot plane.  
 
-_zero_dm_ you can guess
+_periodicity_ looks for periodic objects.    
 
-_zero_dm_with_outliers_ this is part of the rfi mitigation routine
+_output_dmt_ outputs the entire de-dispersed data to a file (in ASCII).  
 
-rfi again this trys to eliminate RFI (we’ve had good results from Lovell data so far, if you have any data with RFI that you could share that would be very helpful).
+_zero_dm_ you can guess.  
 
-debug this gives detailed output
+_zero_dm_with_outliers_ this is part of the rfi mitigation routine and aims to remove RFI in spectra.
 
-file <your input file>
+_rfi_ again this tries to eliminate RFI in channels.  
+
+_threshold_ This outputs a thresholded de-dispersed plane (AstroAccelerate normally outputs peaks only).
+
+_fdas_custom_fft_ Uses our fastest shared memory based FDAS search.  
+
+_fdas_inbin_ Performs some interbinning out the output of FDAS.  
+
+_fdas_norm_ De-reds the input to FDAS.  
+
+_debug_ Outputs detailed information about the code and processing steps.  
+
+_analysis_debug_ Uses a CPU code to perform analysis, this is used to debug our GPU code.
+
+_failsafe_ Puts the code in failsafe mode. This turns off optimizations but ensures you get a result.
+
+_file <your input file>_ This is the path to your input file.
 
