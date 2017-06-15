@@ -1,4 +1,4 @@
-**32 bit Implementation**
+# **32 bit Implementation**
 
 The code now reads 32 bit filterbank files. Because a significant re-write of the code would be needed to implement true 32 bit functionality we have produced a routine to scale the data to 16 bits. 
 The data in the files are re-scaled to an unsigned short (16 bit value between 0 and 65535). This is achieved by...
@@ -8,7 +8,7 @@ The data in the files are re-scaled to an unsigned short (16 bit value between 0
 3. Filterbank data are then read from the file and stored as an unsigned short using the following conversion:
 16 bit value = (32 bit value - minimum) / bin
 
-**Results**
+## **Results**
 
 The following images show a comparison of two filterbank files created using sigproc fake. 
 The only difference is one is 32 bit, the other 16 bit.
