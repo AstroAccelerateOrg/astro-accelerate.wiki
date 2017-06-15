@@ -35,6 +35,8 @@ debug
 -failsafe  
 file ~/filterbank/ska-mid-b2.fil  
 
+The minus "-" in front of a keyword tells AstroAccelerate to ignore that input.
+
 Lets look at the keywords and their arguments one by one.
 
 _range_ tells the code to de-disperse and has input
@@ -47,20 +49,20 @@ range 500  900  0.4  2 2
 
 tells the code to dedisperse from a dm of 500 to a dm of 900 in steps of 0.4 (making (900-500)/0.4 dm trials) with input data downsampled (in time by 2, so 64uS would be binned into 128uS samples).
 
-Next, sigma_cutoff is the SNR cutoff for your single pulse search. 
+_sigma_cutoff_ is the SNR cutoff for your single pulse search. 
 
-analysis tells the code to analyse the dedispersed data outputting data into the output directory, these are binary files and so can be read in gnuplot (for example, you could use python etc) using:
+_analysis_ tells the code to analyse the de-dispersed data outputting data into the output directory, these are binary files and so can be read in gnuplot (for example, you could use python etc) using:
 splot "./57663_22588_B0531+21_000007.fil/global_analysed_frb.dat" binary format="%float%float%float%float" u 1:2:3 palette
 
-acceleration does a Fourier domain acceleration search on the data.
+_acceleration_ tells the code to perform a Fourier domain acceleration search on the data.
 
-periodicity looks for periodic objects
+_periodicity_ looks for periodic objects
 
-output_dmt outputs the entire dedispersed data to a file (in ASCII)
+_output_dmt_ outputs the entire de-dispersed data to a file (in ASCII)
 
-zero_dm you can guess
+_zero_dm_ you can guess
 
-zero_dm_with_outliers this is part of the rfi mitigation routine
+_zero_dm_with_outliers_ this is part of the rfi mitigation routine
 
 rfi again this trys to eliminate RFI (we’ve had good results from Lovell data so far, if you have any data with RFI that you could share that would be very helpful).
 
