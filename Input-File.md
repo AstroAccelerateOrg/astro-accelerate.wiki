@@ -26,7 +26,7 @@ analysis
 -zero_dm  
 -zero_dm_with_outliers  
 -rfi  
-threshold  
+-threshold  
 -fdas_custom_fft  
 -fdas_inbin  
 -fdas_norm  
