@@ -8,6 +8,7 @@ There is an option to perform outlier rejection on individual channels "rfi".
 ## **Results**
 
 The following gif shows images of data collected on the Lovell telescope<sup>1</sup> processed using AstroAccelerate.  
+
 Image Left:   No RFI mitigation.  
 Image Center: Old RFI AstroAccelerate Algorithms.  
 Image Right:  New algorithms using a moving average (enabled with both "zero_dm_with_outliers" and "rfi" keywords).  
