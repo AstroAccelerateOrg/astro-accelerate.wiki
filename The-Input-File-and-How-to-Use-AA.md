@@ -1,10 +1,10 @@
 # **Input File**
 
-To run AstroAccelerate you must supply it with an input file that describes what you would like the code to do. This can contain a de-dispersion range, whether or not to mitigate for RFI, to zero-dm, to perform a single pulse search, output peaks in the processed data, perform a periodicity or fourier domain acceleration search.  
+To run AstroAccelerate you must supply it with an input file that describes what you would like the code to do. This can contain a de-dispersion range, whether or not to mitigate for RFI, to zero-dm, to perform a single pulse search, output peaks in the processed data, perform a periodicity or Fourier domain acceleration search.  
 
-To run the code with your input go to the "scripts" direcotry and then type:
+To run the code with your input go to the "scripts" directory and then type:
 
-_./astroaccelerate.sh ../input_files/<your input file>_
+_./astroaccelerate.sh ../input_files/your input file_
 
 ## **Example**
 
@@ -51,7 +51,7 @@ so…
 
 range 500  900  0.4  2 2
 
-tells the code to dedisperse from a dm of 500 to a dm of 900 in steps of 0.4 (making (900-500)/0.4 dm trials) with input data downsampled (in time by 2, so 64uS would be binned into 128uS samples).
+tells the code to de-disperse from a dm of 500 to a dm of 900 in steps of 0.4 (making (900-500)/0.4 dm trials) with input data downsampled (in time by 2, so 64uS would be binned into 128uS samples).
 
 _sigma_cutoff_ is the SNR cutoff for your single pulse search. 
 
