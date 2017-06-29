@@ -7,7 +7,6 @@ Nassim Ouannoughi
 Ania Brown
 Wes Armour  
 
-
 _Physics Department:_  
 Aris Kastergiou  
 Christopher Williams  
@@ -20,8 +19,8 @@ Mike Giles
 **Silesian University in Opava**  
 Jan Novotný  
 
-**Zenotech**
-James Sharpe
+**Zenotech**  
+James Sharpe  
 
 **University of Bristol**  
 Dan Curran  
