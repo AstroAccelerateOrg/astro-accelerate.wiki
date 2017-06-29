@@ -31,3 +31,9 @@ Simon McIntosh Smith
 
 **Max Planck Institute for Radio Astronomy**  
 Ewan Barr  
+
+**University of Manchester**  
+Ben Stappers  
+Mitch Mickaliger  
+Prabu Thiagaraj  
+Jayanta Roy  
