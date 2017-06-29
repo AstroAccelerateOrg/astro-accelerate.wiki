@@ -18,11 +18,9 @@ _Maths Department:_
 Mike Giles 
 
 **Silesian University in Opava**  
-
 Jan Novotný  
 
 **Zenotech**
-
 James Sharpe
 
 **University of Bristol**  
