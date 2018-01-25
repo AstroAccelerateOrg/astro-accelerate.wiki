@@ -20,9 +20,9 @@ range	1500 2000 1.0  4 4
 range	2000 3000 2.0  8 8  
 sigma_cutoff	6  
 sigma_constant  3.0  
-max_boxcar_width_in_sec 0.5
-periodicity_sigma_cutoff 20
-periodicity_harmonics 32
+max_boxcar_width_in_sec 0.5  
+periodicity_sigma_cutoff 20  
+periodicity_harmonics 32    
 analysis  
 -acceleration  
 -output_ffdot_plan  
