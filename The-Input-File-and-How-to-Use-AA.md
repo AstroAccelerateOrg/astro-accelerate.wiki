@@ -32,7 +32,7 @@ analysis
 -zero_dm  
 -zero_dm_with_outliers  
 -rfi  
--threshold
+-threshold  
 -baselinenoise  
 -fdas_custom_fft  
 -fdas_inbin  
