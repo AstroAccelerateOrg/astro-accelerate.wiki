@@ -19,8 +19,10 @@ range	1200 1500 0.8  4 4
 range	1500 2000 1.0  4 4  
 range	2000 3000 2.0  8 8  
 sigma_cutoff	6  
-sigma_constant  4.0  
-max_boxcar_width_in_sec 0.5  
+sigma_constant  3.0  
+max_boxcar_width_in_sec 0.5
+periodicity_sigma_cutoff 20
+periodicity_harmonics 32
 analysis  
 -acceleration  
 -output_ffdot_plan  
@@ -30,7 +32,8 @@ analysis
 -zero_dm  
 -zero_dm_with_outliers  
 -rfi  
--threshold  
+-threshold
+-baselinenoise
 -fdas_custom_fft  
 -fdas_inbin  
 -fdas_norm  
@@ -55,7 +58,13 @@ tells the code to de-disperse from a dm of 500 to a dm of 900 in steps of 0.4 (m
 
 _sigma_cutoff_ is the SNR cutoff for your single pulse search. 
 
-_max_boxcar_width_in_sec_ tells the single pulse search code what the maximum width (in seconds) of single pulses to search for.  
+_sigma_constant_ is multiple of standard deviation which is used for outlier rejection
+
+_max_boxcar_width_in_sec_ tells the single pulse search code what the maximum width (in seconds) of single pulses to search for.
+
+_periodicity_sigma_cutoff_ is the SNR cutoff used in your search for periodic objects. Applies only when _periodicity_ is enabled.
+
+_periodicity_harmonics_ in the number of harmonics used in harmonic summing.
 
 _analysis_ tells the code to analyse the de-dispersed data outputting data into the output directory, these are binary files and so can be read in gnuplot (for example, you could use python etc) using:
 splot "./57663_22588_B0531+21_000007.fil/global_analysed_frb.dat" binary format="%float%float%float%float" u 1:2:3 palette
@@ -77,6 +86,8 @@ _zero_dm_with_outliers_ this is part of the rfi mitigation routine and aims to r
 _rfi_ again this tries to eliminate RFI in channels.  
 
 _threshold_ This outputs a thresholded de-dispersed plane (AstroAccelerate normally outputs peaks only).
+
+_baselinenoise_ enables outlier rejection during calculation of mean and standard deviation.
 
 _fdas_custom_fft_ Uses our fastest shared memory based FDAS search.  
 
