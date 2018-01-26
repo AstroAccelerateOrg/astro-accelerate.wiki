@@ -16,7 +16,7 @@ Periodic with P=70ms, DM=2100, initial SNR=8 and width w=43,75 samples (4% duty 
 
 
 [[https://github.com/AstroAccelerateOrg/astro-accelerate/blob/master/doc/figures/SPDT_Wvar.jpg]]
-Reported pulse widths for different signals at DM=90 with initial SNR=8. Top left: w=100samples; Top right: w=200 samples; Bottom right: w=400 samples; Bottom left: w=800 samples.
+Reported pulse width for different signals at DM=90 with initial SNR=8. Top left: w=100samples; Top right: w=200 samples; Bottom right: w=400 samples; Bottom left: w=800 samples.
 
 [[https://github.com/AstroAccelerateOrg/astro-accelerate/blob/master/doc/figures/SPDT_P100_DM50_W62_SNRvar.jpg]]
 Detection of periodic signals with different initial SNR (DM=50; P=100ms). Top left: SNR=8; Top right: SNR=4; Bottom right: SNR=2; Bottom left: SNR=1.
